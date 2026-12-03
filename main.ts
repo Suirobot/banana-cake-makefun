@@ -16,15 +16,14 @@ const OUT = "/output/entry.txt";
 // The recipe, section by section: the title line first, then the
 // ingredients with pounds and grams side by side.
 const PARTS = [
-  "ONE-POUND BANANA CAKE",
-  "Ingredients: 1 lb (454 g) each of plain flour, soft butter, sugar, eggs (about 9), and very ripe mashed bananas (about 4); plus 1 tsp baking soda, 1 tsp salt, 1 tsp vanilla.",
-  "1. Heat oven to 325F (165C). Grease and line a 10-inch bundt pan.",
-  "2. Beat butter and sugar 5 minutes until pale and fluffy.",
-  "3. Beat in eggs one at a time, then vanilla and bananas.",
-  "4. Fold in flour, soda and salt until just combined. Fill the pan and level the top.",
-  "5. Bake 65-75 minutes until golden and a skewer comes out clean. Cool 15 minutes, then turn out.",
-  "Variations: fold in chopped walnuts for crunch, or add chocolate chips for a sweeter cake.",
-  "Tips: use black-spotted bananas for the strongest flavour; bring eggs to room temperature so the batter does not curdle; do not overmix after adding flour or the crumb turns tough.",
+  "ONE-POUND BANANA CAKE: deep-golden crust, tender buttery crumb, banana in every bite.",
+  "Ingredients: 1 lb (454 g) each of flour, soft butter, sugar, eggs (about 9) and mashed very ripe bananas (about 4); plus 1 tsp each baking soda, fine salt, vanilla.",
+  "1. Heat oven to 325F (165C). Grease and flour a 10-inch bundt pan.",
+  "2. Beat butter and sugar 5 min till pale and fluffy. Add eggs one at a time, then vanilla and banana.",
+  "3. Fold in flour, soda and salt just until no dry streaks show; scrape into pan, level top.",
+  "4. Bake 65-75 min till deep golden and a skewer comes out clean. Rest 15 min; turn out.",
+  "Variations: (1) Walnut crunch: fold in 0.25 lb (113 g) toasted walnuts. (2) Cinnamon swirl: ripple in 2 tbsp sugar mixed with 1 tsp cinnamon.",
+  "Tips: (1) Moist crumb: stop when a skewer comes out clean; extra minutes dry it. (2) Even rise: room-temperature eggs, added slowly, keep the batter smooth; level the top. (3) Bold banana: black-ripe bananas only, fork-mashed so sweet flecks survive.",
 ];
 const LINE = PARTS.join("\n");
 
